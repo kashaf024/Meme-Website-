@@ -1,0 +1,67 @@
+html{
+   background-color: #c0e6f2;
+}
+
+
+  .libertinus-keyboard-regular {
+  font-family: "Libertinus Keyboard", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  } 
+
+  .funnel-display-font-2 {
+  font-family: "Funnel Display", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+
+
+  h1{
+    font-size: 40px;
+    text-align: center;
+  }
+
+  p,
+  li{
+     font-size: 16px;
+     line-height: 2;
+    letter-spacing: 1px;
+    }
+
+
+  img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.container {
+  display: flex;      
+  gap: 5px;       
+  justify-content: space-evenly; 
+  }
+
+.button-container {
+  display: flex;
+  justify-content: center;
+}
+
+.my-button{
+  font-family: "Funnel Display", sans serif
+}
+
+.box {
+  flex: 1;            
+  max-width: 300px;   
+  padding: 10px;
+  border: 10px solid rgb(80, 145, 173);
+  background: rgb(223, 189, 215);
+  border-radius: 10px;
+  text-align: left;
+  }
+  
+
+
+
