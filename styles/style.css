@@ -26,13 +26,14 @@ html{
   p,
   li{
      font-size: 16px;
-     line-height: 2;
-    letter-spacing: 1px;
+     line-height: 1.5;
+     letter-spacing: 1px;
     }
 
 
   img {
   display: block;
+  border-radius: 30%;
   margin: 0 auto;
   max-width: 100%;
 }
@@ -49,7 +50,23 @@ html{
 }
 
 .my-button{
-  font-family: "Funnel Display", sans serif
+  font-family: "Funnel Display", sans serif;
+  font-size: 16px;
+  padding: 16px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  transition-duration: 0.4s;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+
+}
+
+.my-button:hover {background-color: #a588c2}
+
+.my-button:active {
+  background-color: #d38aac;
+  box-shadow: 0 5px #666;
+  transform: translateY(4px);
 }
 
 .box {
